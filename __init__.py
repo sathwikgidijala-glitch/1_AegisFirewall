@@ -1,1 +1,1 @@
-# Mock support-ticket app package
+# Evaluation harness package
