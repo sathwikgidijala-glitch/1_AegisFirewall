@@ -1,1 +1,1 @@
-# Evaluation harness package
+# Prompt-injection firewall package
